@@ -1,0 +1,7 @@
+apiVersion: oracle.example.com/v1
+kind: OracleApp
+metadata:
+  name: test-app
+spec:
+  name: "FormsApp"
+  version: "12.2"
